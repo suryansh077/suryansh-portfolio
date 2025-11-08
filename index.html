@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Suryansh Pratap Singh — Portfolio</title>
+  <meta name="description" content="Portfolio of Suryansh Pratap Singh — Software Engineer & AI/ML Enthusiast" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0f14;
+      --card:#0f1720;
+      --muted:#9aa6b2;
+      --accent:#7c3aed;
+      --glass: rgba(255,255,255,0.04);
+      --glass-2: rgba(255,255,255,0.02);
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#030409 0%, var(--bg) 100%);color:#e6eef6}
+    a{color:var(--accent);text-decoration:none}
+    .container{max-width:1100px;margin:36px auto;padding:24px}
+
+    /* NAV */
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .avatar{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#3b82f6);display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff}
+    nav a{margin-left:16px;font-weight:600;color:var(--muted)}
+    nav a:hover{color:#fff}
+
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center;margin-top:18px}
+    .intro h1{margin:0;font-size:28px}
+    .intro p{color:var(--muted);margin:12px 0 18px;line-height:1.5}
+    .cta{display:flex;gap:12px}
+    .btn{background:linear-gradient(90deg,var(--accent),#4f46e5);padding:10px 16px;border-radius:10px;border:0;color:white;font-weight:700;cursor:pointer}
+    .ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px 16px;border-radius:10px;color:var(--muted)}
+
+    /* CARD */
+    .card{background:linear-gradient(180deg,var(--card), #091018);border-radius:14px;padding:18px;box-shadow:0 6px 24px rgba(2,6,23,0.6);}
+    .stats{display:flex;gap:12px}
+    .stat{flex:1;text-align:center;padding:12px;border-radius:10px;background:var(--glass)}
+    .stat h3{margin:0}
+
+    /* SKILLS & EXPERIENCE */
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+    .skills-list{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{padding:8px 10px;border-radius:999px;background:var(--glass-2);color:var(--muted);font-weight:600}
+
+    /* Projects */
+    .projects{display:grid;gap:12px;margin-top:12px}
+    .project{display:flex;gap:14px;align-items:flex-start;padding:14px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border:1px solid rgba(255,255,255,0.03)}
+    .project .meta{flex:1}
+    .project h4{margin:0 0 6px}
+    .tags{display:flex;gap:8px;flex-wrap:wrap}
+
+    /* Experience & Certifications */
+    .timeline{display:flex;flex-direction:column;gap:12px}
+    .item{padding:12px;border-radius:10px;background:var(--glass)}
+
+    /* CONTACT */
+    form{display:grid;gap:10px}
+    input,textarea{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:12px;border-radius:8px;color:#e9f0f7}
+    textarea{min-height:120px}
+
+    footer{margin-top:28px;padding:18px;text-align:center;color:var(--muted)}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      nav a{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">SP</div>
+        <div>
+          <div style="font-weight:800">Suryansh Pratap Singh</div>
+          <div style="font-size:12px;color:var(--muted)">Software Engineer | AI & ML Enthusiast</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="card intro">
+          <h1>Hi, I'm <span style="color:var(--accent)">Suryansh</span> — Software Engineer & AI/ML Specialist</h1>
+          <p>I’m an MCA (AI & ML) student with hands-on experience in full-stack development, AI projects, and cybersecurity. I build scalable AI-driven web apps and love solving real-world problems with code.</p>
+          <div class="cta">
+            <a class="btn" href="/mnt/data/Suryansh Pratap Singh Resume.pdf" download>Download Resume</a>
+            <a class="ghost" href="https://github.com/suryansh077" target="_blank">GitHub</a>
+            <a class="ghost" href="https://www.linkedin.com/in/suryansh-pratap-singh-a5a265219?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BVHORT10yR42ckSz3bpa5Ig%3D%3D" target="_blank">LinkedIn</a>
+          </div>
+
+          <div style="margin-top:16px" class="stats">
+            <div class="stat">
+              <div style="font-size:18px;font-weight:800">AI & ML</div>
+              <div style="color:var(--muted);margin-top:6px">TensorFlow, Scikit-learn</div>
+            </div>
+            <div class="stat">
+              <div style="font-size:18px;font-weight:800">Full‑Stack</div>
+              <div style="color:var(--muted);margin-top:6px">React, Django, Spring Boot</div>
+            </div>
+            <div class="stat">
+              <div style="font-size:18px;font-weight:800">Cloud</div>
+              <div style="color:var(--muted);margin-top:6px">AWS, Azure, Oracle</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-top:18px">
+          <div class="card">
+            <h3 id="skills">Skills</h3>
+            <div class="skills-list" style="margin-top:10px">
+              <!-- Programming -->
+              <div class="chip">Python</div>
+              <div class="chip">C / C++</div>
+              <div class="chip">Java</div>
+              <div class="chip">Golang</div>
+              <div class="chip">JavaScript</div>
+              <div class="chip">HTML & CSS</div>
+              <div class="chip">React.js</div>
+              <div class="chip">AngularJS</div>
+              <div class="chip">Node.js</div>
+              <div class="chip">Django / Flask</div>
+              <div class="chip">Spring Boot</div>
+              <div class="chip">MySQL</div>
+              <div class="chip">MongoDB</div>
+              <div class="chip">AWS</div>
+              <div class="chip">Azure</div>
+              <div class="chip">Oracle Cloud</div>
+              <div class="chip">Docker</div>
+              <div class="chip">Git</div>
+              <div class="chip">TensorFlow</div>
+              <div class="chip">Scikit-Learn</div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Education</h3>
+            <div style="margin-top:10px;color:var(--muted)">
+              <strong>MCA (AI & ML)</strong> — Galgotias University (8.0 CGPA, till 3rd sem)<br>
+              <strong>BCA</strong> — University of Lucknow (2024)
+            </div>
+
+            <h3 style="margin-top:14px">Certifications</h3>
+            <div style="margin-top:8px;color:var(--muted);font-size:14px">
+              Python (GUVI), Oracle Data Science Professional, Oracle Generative AI Professional, CCNA, IBM AI Fundamentals, Ethical Hacker (Cisco NetAcad), React.js (Simplilearn) and many more.
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3>Contact</h3>
+          <div style="color:var(--muted);margin-top:8px">
+            <div><strong>Location:</strong> Mehanpara, Amethi, Uttar Pradesh</div>
+            <div><strong>Phone:</strong> +91 7388089077</div>
+            <div><strong>Email:</strong> suryansht862@gmail.com</div>
+            <div style="margin-top:10px">
+              <a class="ghost" href="https://github.com/suryansh077" target="_blank">GitHub</a>
+              <a class="ghost" href="https://www.linkedin.com/in/suryansh-pratap-singh-a5a265219?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BVHORT10yR42ckSz3bpa5Ig%3D%3D" target="_blank" style="margin-left:8px">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3>Quick Stats</h3>
+          <div style="display:flex;gap:8px;margin-top:8px">
+            <div style="flex:1;text-align:center">
+              <div style="font-weight:800">7+</div>
+              <div style="color:var(--muted);font-size:13px">Certifications</div>
+            </div>
+            <div style="flex:1;text-align:center">
+              <div style="font-weight:800">6</div>
+              <div style="color:var(--muted);font-size:13px">Projects</div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="projects" style="margin-top:20px">
+      <h2 style="margin-bottom:8px">Projects</h2>
+      <div class="projects">
+        <div class="project card">
+          <div style="width:8px;border-radius:6px;background:linear-gradient(180deg,var(--accent),#3b82f6)"></div>
+          <div class="meta">
+            <h4>AI Resume Builder and Coach <small style="color:var(--muted)"> (Sep 2025 - Oct 2025)</small></h4>
+            <p style="color:var(--muted);margin:6px 0">An AI-powered resume builder that analyzes job descriptions and optimizes resume content for ATS and recruiters. Built with Python, Flask, and transformer-based NLP models.</p>
+            <div class="tags">
+              <span class="chip">Python</span>
+              <span class="chip">Flask</span>
+              <span class="chip">NLP</span>
+            </div>
+            <div style="margin-top:8px">
+              <a href="#" class="ghost">Live</a>
+              <a href="https://github.com/suryansh077" target="_blank" class="ghost" style="margin-left:8px">Source</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project card">
+          <div style="width:8px;border-radius:6px;background:linear-gradient(180deg,#f97316,#f43f5e)"></div>
+          <div class="meta">
+            <h4>AI Stock & Crypto Prediction Assistant <small style="color:var(--muted)"> (Nov 2024 - Jan 2025)</small></h4>
+            <p style="color:var(--muted);margin:6px 0">A model-driven assistant that predicts stock and crypto trends using time-series models and ML ensembles. Includes a dashboard and backtesting utilities.</p>
+            <div class="tags"><span class="chip">TensorFlow</span><span class="chip">Pandas</span><span class="chip">Backtesting</span></div>
+            <div style="margin-top:8px"><a href="#" class="ghost">Demo</a><a href="https://github.com/suryansh077" target="_blank" class="ghost" style="margin-left:8px">Source</a></div>
+          </div>
+        </div>
+
+        <div class="project card">
+          <div style="width:8px;border-radius:6px;background:linear-gradient(180deg,#10b981,#06b6d4)"></div>
+          <div class="meta">
+            <h4>Medirate — Treatment & Medication Price Comparison (May 2024 - Jul 2024)</h4>
+            <p style="color:var(--muted);margin:6px 0">A healthcare price comparison platform to help users compare treatment and medication costs across providers. Built with React, Node.js and MongoDB.</p>
+            <div class="tags"><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">MongoDB</span></div>
+            <div style="margin-top:8px"><a href="#" class="ghost">Live</a><a href="https://github.com/suryansh077" target="_blank" class="ghost" style="margin-left:8px">Source</a></div>
+          </div>
+        </div>
+
+        <div class="project card">
+          <div style="width:8px;border-radius:6px;background:linear-gradient(180deg,#8b5cf6,#06b6d4)"></div>
+          <div class="meta">
+            <h4>Advanced Chatbot <small style="color:var(--muted)"> (Mar 2024)</small></h4>
+            <p style="color:var(--muted);margin:6px 0">An NLP-based chatbot implemented in Python using transformer models and webhook integration for practical tasks.</p>
+            <div class="tags"><span class="chip">Python</span><span class="chip">NLP</span></div>
+            <div style="margin-top:8px"><a href="#" class="ghost">Demo</a><a href="https://github.com/suryansh077" target="_blank" class="ghost" style="margin-left:8px">Source</a></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="experience" style="margin-top:22px">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <div class="item card">
+          <strong>Software Development Engineer Intern</strong> — BlueStock.AI<br><small style="color:var(--muted)">Nov 2025 – Jan 2026 (current)</small>
+          <div style="color:var(--muted);margin-top:6px">Working on full-stack AI applications, model integration, and cloud deployment using Python, React and REST APIs.</div>
+        </div>
+
+        <div class="item card">
+          <strong>Cybersecurity Intern</strong> — NullClass<br><small style="color:var(--muted)">Apr 2025 – Oct 2025</small>
+          <div style="color:var(--muted);margin-top:6px">Performed vulnerability assessments, penetration testing using Nmap, Burp Suite, and Wireshark.</div>
+        </div>
+
+        <div class="item card">
+          <strong>Python & Android Developer</strong> — PIE Infotech<br><small style="color:var(--muted)">Nov 2023 – Dec 2023</small>
+          <div style="color:var(--muted);margin-top:6px">Built Android apps with Firebase and RESTful APIs.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:22px">
+      <h2>Contact</h2>
+      <div class="grid-2" style="margin-top:10px">
+        <div class="card">
+          <h3>Get in touch</h3>
+          <form onsubmit="handleContact(event)">
+            <input id="name" placeholder="Your name" required />
+            <input id="email" type="email" placeholder="Your email" required />
+            <textarea id="message" placeholder="Message" required></textarea>
+            <button type="submit" class="btn">Send message</button>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3>Other ways</h3>
+          <p style="color:var(--muted)">Email: <a href="mailto:suryansht862@gmail.com">suryansht862@gmail.com</a></p>
+          <p style="color:var(--muted)">Phone: +91 7388089077</p>
+          <p style="color:var(--muted)">Instagram: <a href="https://instagram.com/suryanshthakur_03" target="_blank">@suryanshthakur_03</a></p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Suryansh Pratap Singh — Built with ❤️ • <a href="https://github.com/suryansh077" target="_blank">GitHub</a>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function handleContact(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const msg = document.getElementById('message').value.trim();
+      if(!name||!email||!msg){alert('Please fill all fields');return}
+      // This will open the user's mail client with a pre-filled message. For production, wire to a server or service.
+      const subject = encodeURIComponent('Portfolio contact from ' + name);
+      const body = encodeURIComponent('Name: '+name+'\nEmail: '+email+'\n\n'+msg);
+      window.location.href = `mailto:suryansht862@gmail.com?subject=${subject}&body=${body}`;
+    }
+  </script>
+</body>
+</html>
